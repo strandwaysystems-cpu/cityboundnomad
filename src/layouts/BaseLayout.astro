@@ -2,7 +2,7 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookieBanner from '../components/CookieBanner.astro';
-import { SITE, SOCIAL, ANALYTICS } from '../data/site';
+import { SITE, SOCIAL, ANALYTICS, AFFILIATES } from '../data/site';
 import '../styles/global.css';
 
 interface Props {
@@ -147,6 +147,23 @@ const allJsonLd = [personSchema, webSchema, ...jsonLd];
             plausible.init();
           </script>
         </Fragment>
+      )
+    }
+
+    {/*
+      GetYourGuide partner analytics (the "integration analyser"). Loaded on
+      every page so GetYourGuide can verify the integration and attribute
+      tour bookings to partner M0TZRO3. Partner ID lives in AFFILIATES.
+    */}
+    {
+      AFFILIATES.getYourGuidePartnerId && (
+        <script
+          is:inline
+          async
+          defer
+          src="https://widget.getyourguide.com/dist/pa.umd.production.min.js"
+          data-gyg-partner-id={AFFILIATES.getYourGuidePartnerId}
+        />
       )
     }
 
