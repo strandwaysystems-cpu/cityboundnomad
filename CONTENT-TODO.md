@@ -14,7 +14,7 @@ object and filling it in; see "Adding an entry" in the README for the shape.
 | List | File | State |
 |---|---|---|
 | Cafés & bars | `cafes.ts` | **1 entry** — Butterfly Lounge, Tallinn, from the origin story. Everywhere else is blank. |
-| Tours | `tours.ts` | **Empty.** The Iceland south-coast day trips are the obvious first entries. |
+| Tours | `tours.ts` | **1 entry** — Iceland south-coast glacier hike, waterfalls and black sand beaches. Operator and price still to add in `detail`. |
 | Hair & skin | `grooming.ts` | **Empty.** |
 | Stays | `stays.ts` | **1 published** — Hi Loft Hostel, Reykjavik. Four others held back (below). |
 | Wardrobe | `wardrobe.ts` | **10 items, none confirmed** (below). |
@@ -24,7 +24,6 @@ is exactly what this site exists not to be.
 
 ### Tours and the GetYourGuide store
 
-`url` is `null` on every tour entry because no tour has been written up yet.
 The programme is settled: tours book through **GetYourGuide**, partner
 `M0TZRO3`, recorded in `AFFILIATES` in `src/data/site.ts` alongside Stay22,
 which covers stays. Travelpayouts is not a booking network here — the row on

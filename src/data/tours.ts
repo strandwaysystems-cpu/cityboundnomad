@@ -31,4 +31,15 @@ export const TOURS_META: ListMeta = {
   order: ['Day trips', 'Walking tours', 'Food & drink', 'Outdoors'],
 };
 
-export const TOURS: Entry[] = [];
+export const TOURS: Entry[] = [
+  {
+    name: 'Glacier Hike, Waterfalls and Black Sand Beaches',
+    category: 'Day trips',
+    city: 'Reykjavik',
+    note: "The south-coast day out of Reykjavik: a glacier hike, the big waterfalls and the black sand beaches in one go. The Hi Loft staff pointed me toward the operators worth the money, and this is the trip that makes Iceland feel like a different planet.",
+    since: 'September 2022',
+    url: 'https://gyg.me/KdAw5JIp',
+    affiliate: true,
+    verified: true,
+  },
+];
