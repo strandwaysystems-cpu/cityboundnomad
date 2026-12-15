@@ -19,6 +19,35 @@ interface Props {
 
 const { essay } = Astro.props;
 
+/* Minimal formatting for essay bodies, rendered without set:html so text is
+   always escaped:
+     - a block starting with "## " becomes a subheading
+     - [text](https://...) becomes a link (external links open in a new tab
+       and are marked rel="sponsored", since they are affiliate links) */
+interface Segment {
+  text: string;
+  href?: string;
+}
+
+function parseLinks(source: string): Segment[] {
+  const out: Segment[] = [];
+  const re = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g;
+  let last = 0;
+  let match: RegExpExecArray | null;
+  while ((match = re.exec(source)) !== null) {
+    if (match.index > last) out.push({ text: source.slice(last, match.index) });
+    out.push({ text: match[1], href: match[2] });
+    last = match.index + match[0].length;
+  }
+  if (last < source.length) out.push({ text: source.slice(last) });
+  return out;
+}
+
+const blocks = essay.body.map((block) => {
+  const isHeading = block.startsWith('## ');
+  return { isHeading, segments: parseLinks(isHeading ? block.slice(3) : block) };
+});
+
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -49,7 +78,24 @@ const jsonLd = [
     <div class="section">
       <div class="container container--narrow">
         <div class="prose">
-          {essay.body.map((paragraph) => <p>{paragraph}</p>)}
+          {
+            blocks.map(({ isHeading, segments }) => {
+              const content = segments.map((seg) =>
+                seg.href ? (
+                  seg.href.startsWith('/') ? (
+                    <a href={seg.href}>{seg.text}</a>
+                  ) : (
+                    <a href={seg.href} target="_blank" rel="sponsored noopener noreferrer">
+                      {seg.text}
+                    </a>
+                  )
+                ) : (
+                  seg.text
+                )
+              );
+              return isHeading ? <h2>{content}</h2> : <p>{content}</p>;
+            })
+          }
         </div>
 
         <p class="mt-4">
