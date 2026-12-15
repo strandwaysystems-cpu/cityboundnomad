@@ -11,6 +11,10 @@
  * The origin-story essay is the one piece of long-form that was actually
  * written, so it is published and has a page at /the-journey/tallinn-may-2022.
  * The other five essays are titles and excerpts with no body behind them.
+ *
+ * Essay body formatting (rendered by src/pages/notes/[slug].astro):
+ *   - a block starting with "## " is a subheading
+ *   - [text](https://...) is a link (external links get rel="sponsored")
  */
 
 export interface Milestone {
@@ -80,15 +84,27 @@ export const ESSAYS: Essay[] = [
     excerpt:
       "I've traveled solo through more than 20 countries in Europe. These are the six lessons I wish I'd known at the start: pacing, where to stay, public transport, tours, meeting people, and booking smarter.",
     body: [
+      "Disclosure: some links in this post are affiliate links. If you book through them, I may earn a small commission at no extra cost to you. It helps keep CityboundNomad running.",
       "I've traveled solo through more than 20 countries in Europe. I've slept in packed hostel dorms and quiet city apartments, caught early trains and missed a few, and made friends in places I never expected to visit. Looking back, I'd do some things differently. Whether this is your first solo trip or your fifteenth, I hope these save you some money, some stress, and a few regrets.",
-      "1. Don't move too fast. My biggest early mistake was rushing. I booked everything far ahead, so I had to leave places I loved and stay longer in places I didn't. My advice: don't book anything more than about a week ahead. You keep the freedom to stay when it feels right and move on when it doesn't. And mix up where you stay. Switching between hostels, hotels and private stays keeps the trip affordable and comfortable, and helps you avoid burning out.",
-      "2. Balance social time and alone time. Solo travel can get lonely if you only stay in hotels and apartments, and hostels can be overwhelming every single night. A budget tip that solves both: in expensive countries like Switzerland, Norway or the UK, choose hostels. You save a lot and meet people easily. In cheaper countries like the Balkans or parts of Eastern Europe, book a private stay. Your own space is affordable there, and it's a good chance to rest.",
-      "3. Learn to use public transportation. Public transport in a foreign country can feel intimidating, but once I got confident with it, my travels opened up. It's far cheaper than Uber or taxis, you see neighborhoods you'd never notice from a car, and day trips and small towns suddenly become easy. Start small, like the airport to the city centre, and let Google Maps or Citymapper do the routing.",
-      "4. Still do tours and experiences. This is one of my biggest regrets. After leaving a city, I'd browse GetYourGuide and find amazing tours I had completely missed. Food tours, day trips, boat rides and local workshops can show you a city in ways you'd never manage alone, and they're an easy way to meet people. Before you arrive anywhere, give GetYourGuide a browse for your destination. There's often something great waiting for you.",
-      "5. Meet locals by starting with other travelers. Meeting locals comes much easier once you're part of a group of travelers. Groups go out more, get invited to more things, and feel more confident starting conversations. The easiest way to find your group is traveler group chats. The most consistent one I've found is the Hostelworld app's chat feature, where you can join chats with other travelers in the same city. You can often use it even if you're in a hotel or apartment, as long as you have a booking through the app.",
-      "6. Skip Airbnb and pick one booking platform. I'd recommend against Airbnb most of the time. Many of the same apartments are listed on Booking.com, Expedia and Trip.com, often with lower fees. Choose one platform and book most of your stays through it so the loyalty points and perks add up. Loyalty hack: if your chosen platform also lists hostels, book your hostels there too. Hostel nights are cheap, so it's an inexpensive way to climb to a higher loyalty tier. With Expedia's One Key program, for example, each night counts toward your tier, including cheap hostel nights. My ideal setup is Hostelworld for group chats and the best range of hostels, plus one main platform like Booking.com or Expedia for everything else.",
+      "## 1. Don't move too fast",
+      "My biggest early mistake was rushing. I booked everything far ahead, so I had to leave places I loved and stay longer in places I didn't. My advice: don't book anything more than about a week ahead. You keep the freedom to stay when it feels right and move on when it doesn't.",
+      "And mix up where you stay. Switching between hostels, hotels and private stays keeps the trip affordable and comfortable, and helps you avoid burning out.",
+      "## 2. Balance social time and alone time",
+      "Solo travel can get lonely if you only stay in hotels and apartments, and hostels can be overwhelming every single night. A budget tip that solves both: in expensive countries like Switzerland, Norway or the UK, choose hostels. You save a lot and meet people easily. In cheaper countries like the Balkans or parts of Eastern Europe, book a private stay. Your own space is affordable there, and it's a good chance to rest.",
+      "## 3. Learn to use public transportation",
+      "Public transport in a foreign country can feel intimidating, but once I got confident with it, my travels opened up. It's far cheaper than Uber or taxis, you see neighborhoods you'd never notice from a car, and day trips and small towns suddenly become easy. Start small, like the airport to the city centre, and let Google Maps or Citymapper do the routing.",
+      "## 4. Still do tours and experiences",
+      "This is one of my biggest regrets. After leaving a city, I'd browse [GetYourGuide](https://gyg.me/hsbxX9Oq) and find amazing tours I had completely missed. Food tours, day trips, boat rides and local workshops can show you a city in ways you'd never manage alone, and they're an easy way to meet people.",
+      "Before you arrive anywhere, give [GetYourGuide](https://gyg.me/hsbxX9Oq) a browse for your destination. There's often something great waiting for you.",
+      "## 5. Meet locals by starting with other travelers",
+      "Meeting locals comes much easier once you're part of a group of travelers. Groups go out more, get invited to more things, and feel more confident starting conversations. The easiest way to find your group is traveler group chats. The most consistent one I've found is the Hostelworld app's chat feature, where you can join chats with other travelers in the same city. You can often use it even if you're in a hotel or apartment, as long as you have a booking through the app.",
+      "## 6. Skip Airbnb and pick one booking platform",
+      "I'd recommend against Airbnb most of the time. Many of the same apartments are listed on [Booking.com](https://booking.stay22.com/strandwayventures/iUvaeub9gE), [Expedia](https://expedia.stay22.com/strandwayventures/UAGsHDrlyW) and Trip.com, often with lower fees. Choose one platform and book most of your stays through it so the loyalty points and perks add up.",
+      "Loyalty hack: if your chosen platform also lists hostels, book your hostels there too. Hostel nights are cheap, so it's an inexpensive way to climb to a higher loyalty tier. With Expedia's One Key program, for example, each night counts toward your tier, including cheap hostel nights.",
+      "My ideal setup is Hostelworld for group chats and the best range of hostels, plus one main platform like [Booking.com](https://booking.stay22.com/strandwayventures/iUvaeub9gE) or [Expedia](https://expedia.stay22.com/strandwayventures/UAGsHDrlyW) for everything else.",
+      "## Final thoughts",
       "Solo travel in Europe is one of the best things I've ever done, and every one of these lessons came from experience. Slow down, stay flexible, get comfortable with local transport, say yes to experiences, and find your people along the way. Have you traveled solo in Europe? I'd love to hear what you'd do differently.",
-      "Disclosure: some links on this site are affiliate links. If you book through them, I may earn a small commission at no extra cost to you. It helps keep CityboundNomad running.",
+      "Ready to plan? Find tours on [GetYourGuide](https://gyg.me/hsbxX9Oq), or search stays on [Booking.com](https://booking.stay22.com/strandwayventures/iUvaeub9gE) and [Expedia](https://expedia.stay22.com/strandwayventures/UAGsHDrlyW).",
     ],
     date: 'December 2026',
     readTime: '6 min',
