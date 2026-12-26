@@ -17,8 +17,11 @@ export interface Entry {
   name: string;
   /** Free-text grouping within its own list: "Coffee", "Outerwear", "Skin". */
   category: string;
-  /** First person, and the reason it earned a place on the list. */
-  note: string;
+  /**
+   * First person, and the reason it earned a place on the list. Leave it out
+   * rather than writing one for Chandler: the row renders fine without it.
+   */
+  note?: string;
   /** Ties the entry to a city in src/data/cities.ts. Match the name exactly. */
   city?: string;
   /** Brand, model, operator, price — whatever the specifics are. */

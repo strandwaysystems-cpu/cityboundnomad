@@ -6,7 +6,9 @@
  * plausible cafés for cities he's visited would be the exact thing this site
  * exists not to do.
  *
- * The one entry below is real — it comes out of the Tallinn origin story.
+ * Every entry below is real. Butterfly Lounge comes out of the Tallinn origin
+ * story; the ones without a `note` are places Chandler named from memory, with
+ * the address looked up. Their notes are his to write.
  *
  * To add one, copy the object and fill it in. `city` must match a city name in
  * src/data/cities.ts exactly, which is what makes it show up on that city's
@@ -26,6 +28,38 @@ export const CAFES_META: ListMeta = {
 };
 
 export const CAFES: Entry[] = [
+  {
+    name: 'Mokka Kaffi',
+    category: 'Coffee',
+    city: 'Reykjavik',
+    detail: 'Skólavörðustígur 3a',
+    url: 'https://www.mokka.is',
+    verified: true,
+  },
+  {
+    name: 'Habits Coffee House',
+    category: 'Coffee',
+    city: 'Kaunas',
+    detail: 'Laisvės alėja 30',
+    url: null,
+    verified: true,
+  },
+  {
+    name: 'H A N S Coffee',
+    category: 'Coffee',
+    city: 'Copenhagen',
+    detail: 'Boldhusgade 6',
+    url: 'https://www.instagram.com/hanscoffeecph',
+    verified: true,
+  },
+  {
+    name: 'Kaffi Loki',
+    category: 'Food',
+    city: 'Reykjavik',
+    detail: 'Lokastígur 28',
+    url: 'https://www.loki.is',
+    verified: true,
+  },
   {
     name: 'Butterfly Lounge',
     category: 'Bars',

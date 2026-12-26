@@ -13,7 +13,7 @@ object and filling it in; see "Adding an entry" in the README for the shape.
 
 | List | File | State |
 |---|---|---|
-| Cafés & bars | `cafes.ts` | **1 entry** — Butterfly Lounge, Tallinn, from the origin story. Everywhere else is blank. |
+| Cafés & bars | `cafes.ts` | **5 entries** — Butterfly Lounge has a note. Mokka Kaffi, Kaffi Loki, Habits Coffee House and H A N S Coffee still need one from Chandler. |
 | Tours | `tours.ts` | **1 entry** — Iceland south-coast glacier hike, waterfalls and black sand beaches. Operator and price still to add in `detail`. |
 | Hair & skin | `grooming.ts` | **Empty.** |
 | Stays | `stays.ts` | **1 published** — Hi Loft Hostel, Reykjavik. Four others held back (below). |

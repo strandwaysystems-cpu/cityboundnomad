@@ -35,7 +35,7 @@ const groups = groupByCategory(entries, order);
                 {showCity && entry.city && <span class="entry-row__city">{entry.city}</span>}
               </p>
               {entry.detail && <p class="body-sm">{entry.detail}</p>}
-              <p class="entry-row__note">{entry.note}</p>
+              {entry.note && <p class="entry-row__note">{entry.note}</p>}
             </div>
             <div class="entry-row__aside">
               {entry.since && <span class="entry-row__since">{entry.since}</span>}
