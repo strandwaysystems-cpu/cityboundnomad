@@ -1,6 +1,7 @@
 ---
 import { SITE, NAV } from '../data/site';
 import Icon from './Icon.astro';
+import LogoMark from './LogoMark.astro';
 
 /*
  * Fixed editorial header. The active link is resolved at build time from the
@@ -14,7 +15,7 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
 <header class="site-header" data-site-header>
   <div class="container">
     <nav aria-label="Primary">
-      <a href="/" class="wordmark">{SITE.name}</a>
+      <a href="/" class="wordmark"><LogoMark size={24} small />{SITE.name}</a>
 
       <ul class="nav-list">
         {

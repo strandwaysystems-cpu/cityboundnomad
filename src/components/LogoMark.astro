@@ -1,0 +1,39 @@
+---
+/*
+ * The Citybound Nomad mark: an open C with three gabled townhouses inside it.
+ * The C follows the text colour and the houses follow --logo-houses, so one
+ * inline SVG works in light, dark, and on the always-dark surfaces.
+ *
+ * `small` is a redraw for roughly 40px and under: taller roofs, no gaps between
+ * the houses. The gaps close up at that size and turn to mush.
+ */
+interface Props {
+  size?: number;
+  small?: boolean;
+}
+
+const { size = 24, small = false } = Astro.props;
+const mark = small
+  ? {
+      box: '-204 -204 361 408',
+      c: 'M156.27 -131.13A204 204 0 1 0 156.27 131.13L101.12 84.85A132 132 0 1 1 101.12 -84.85Z',
+      houses: 'M-132.84 13.29L-89 -34L-44.5 14L0 -34L44.5 14L89 -34L132.84 13.29A133.5 133.5 0 0 1 -132.84 13.29Z',
+    }
+  : {
+      box: '-200 -200 358 400',
+      c: 'M157.6 -123.13A200 200 0 1 0 157.6 123.13L96.14 75.11A122 122 0 1 1 96.14 -75.11Z',
+      houses: 'M-120.15 28.55L-84.67 -8L-45.83 32V66H-38.83V32L0 -8L38.83 32V66H45.83V32L84.67 -8L120.15 28.55A123.5 123.5 0 0 1 -120.15 28.55Z',
+    };
+---
+
+<svg
+  class="logo-mark"
+  xmlns="http://www.w3.org/2000/svg"
+  height={size}
+  viewBox={mark.box}
+  aria-hidden="true"
+  focusable="false"
+>
+  <path class="logo-mark__houses" d={mark.houses}></path>
+  <path fill="currentColor" d={mark.c}></path>
+</svg>

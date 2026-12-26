@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/Icon.astro';
+import LogoMark from '../components/LogoMark.astro';
 import { SITE, LEGAL_NAV } from '../data/site';
 import { IMAGES } from '../data/images';
 import { BIO, BIO_GROUPS } from '../data/links';
@@ -28,7 +29,7 @@ import { CITIES, COUNTRY_COUNT } from '../data/cities';
 
     <div class="bio__inner">
       <header class="bio__head">
-        <a href="/" class="bio__wordmark">{SITE.name}</a>
+        <a href="/" class="bio__wordmark"><LogoMark size={72} />{SITE.name}</a>
         <p class="bio__handle">{BIO.handle}</p>
         <p class="bio__strap">{BIO.strapline}</p>
         <p class="bio__count">

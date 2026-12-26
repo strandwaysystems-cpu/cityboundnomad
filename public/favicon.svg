@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="CityboundNomad">
-  <!-- Rounded square in the brand near-black, with the C monogram drawn as an
-       arc rather than text so it renders identically without Cormorant loaded. -->
-  <rect width="512" height="512" rx="96" fill="#1A1A18"/>
-  <path d="M 336.3 141.3 A 140 140 0 1 0 336.3 370.7"
-        fill="none" stroke="#4E8A6F" stroke-width="46" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-256 -256 512 512"><rect x="-256" y="-256" width="512" height="512" rx="96" fill="#1A1A18"/><g transform="translate(14 0)"><path fill="#5FB491" d="M-132.84 13.29L-89 -34L-44.5 14L0 -34L44.5 14L89 -34L132.84 13.29A133.5 133.5 0 0 1 -132.84 13.29Z"/><path fill="#FCFCFA" d="M156.27 -131.13A204 204 0 1 0 156.27 131.13L101.12 84.85A132 132 0 1 1 101.12 -84.85Z"/></g></svg>

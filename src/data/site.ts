@@ -14,7 +14,7 @@ export const SITE = {
   author: 'Chandler',
   parentEntity: 'An entity of Strandway Systems',
   locale: 'en',
-  ogImage: '/og-image.jpg',
+  ogImage: '/og-image.jpg?v=2',
 } as const;
 
 export const SOCIAL = {
