@@ -1,7 +1,8 @@
 /*
  * The wardrobe — what's in the bag.
  *
- * Carried over from the Manus build's capsule list. Every item below is still
+ * The entries at the top are pieces Chandler has confirmed owning. The rest were
+ * carried over from the Manus build's capsule list and are still
  * `verified: false`: the brands, prices and quantities were generated as
  * first-draft filler and were never checked against what Chandler actually
  * owns. They render nothing until confirmed. See src/data/flags.ts.
@@ -15,13 +16,20 @@ export const WARDROBE_META: ListMeta = {
   slug: 'wardrobe',
   title: 'Wardrobe',
   intro:
-    "Everything I travel with, listed. Functionality first, one bag, a palette that works in every city. Nothing here I don't wear.",
+    "What I travel with, added one piece at a time. Functionality first, one bag, a palette that works in every city. Nothing here I don't wear.",
   empty:
     'Being rebuilt from what is genuinely in the bag right now, rather than approximated. Back shortly.',
   order: ['Tops', 'Bottoms', 'Outerwear', 'Footwear', 'Bag'],
 };
 
 export const WARDROBE: Entry[] = [
+  // Confirmed by Chandler, December 2026: worn together in Riga. Model, price,
+  // time owned and a note are still to come from Chandler.
+  { name: 'Black hooded coat', category: 'Outerwear', detail: 'FRENN Helsinki', url: null, verified: true },
+  { name: 'Black trousers', category: 'Bottoms', detail: 'lululemon', url: null, verified: true },
+  { name: 'Black Chelsea boots', category: 'Footwear', detail: 'Thursday Boots', url: null, verified: true },
+
+  // Unconfirmed filler from the Manus build. Not published.
   { name: 'Merino wool crew neck', category: 'Tops', detail: 'Uniqlo · €35', note: '3× black, navy, grey', url: null, verified: false },
   { name: 'Oxford button-down', category: 'Tops', detail: 'COS · €65', note: '2× white, light blue', url: null, verified: false },
   { name: 'Merino T-shirt', category: 'Tops', detail: 'Outlier · €95', note: '2× black, charcoal', url: null, verified: false },
