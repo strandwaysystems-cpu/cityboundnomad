@@ -17,7 +17,7 @@ object and filling it in; see "Adding an entry" in the README for the shape.
 | Tours | `tours.ts` | **1 entry** — Iceland south-coast glacier hike, waterfalls and black sand beaches. Operator and price still to add in `detail`. |
 | Hair & skin | `grooming.ts` | **Empty.** |
 | Stays | `stays.ts` | **1 published** — Hi Loft Hostel, Reykjavik. Four others held back (below). |
-| Wardrobe | `wardrobe.ts` | **5 entries**: coat, trousers, boots, suitcase, backpack. Model, price and notes still to come from Chandler. 10 filler items held back (below). |
+| Wardrobe | `wardrobe.ts` | **5 entries**: coat, trousers, boots, suitcase, backpack. Model and price still to come from Chandler. 10 filler items held back (below). |
 
 Nothing was invented to fill these. A café list for cities someone hasn't sat in
 is exactly what this site exists not to be.

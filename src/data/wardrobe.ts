@@ -23,13 +23,14 @@ export const WARDROBE_META: ListMeta = {
 };
 
 export const WARDROBE: Entry[] = [
-  // Confirmed by Chandler, December 2026: worn and carried in Riga. Model,
-  // price, time owned and a note are still to come from Chandler.
-  { name: 'Black hooded coat', category: 'Outerwear', detail: 'FRENN Helsinki', url: null, verified: true },
-  { name: 'Black trousers', category: 'Bottoms', detail: 'lululemon', url: null, verified: true },
-  { name: 'Black Chelsea boots', category: 'Footwear', detail: 'Thursday Boots', url: null, verified: true },
-  { name: 'Black suitcase', category: 'Luggage', detail: 'LEVEL8', url: null, verified: true },
-  { name: 'Backpack', category: 'Luggage', detail: 'lululemon', url: null, verified: true },
+  // Confirmed by Chandler, December 2026: worn and carried in Riga. Notes
+  // are Chandler's own words, lightly tidied. Model, price and time owned are
+  // still to come.
+  { name: 'Black hooded coat', category: 'Outerwear', detail: 'FRENN Helsinki', note: "Unique Nordic design from a local Finnish brand. Minimalistic simplicity without compromising on style. To me it has a very Finnish style.", url: null, verified: true },
+  { name: 'Black trousers', category: 'Bottoms', detail: 'lululemon', note: "A great brand for versatility. You can use a lot of their pieces both on a hike and going out at night, and they're very packable.", url: null, verified: true },
+  { name: 'Black Chelsea boots', category: 'Footwear', detail: 'Thursday Boots', note: "Durable, high quality and at a good price.", url: null, verified: true },
+  { name: 'Black suitcase', category: 'Luggage', detail: 'LEVEL8', note: "Looks great and has great wheels, so it rolls easily and smoothly.", url: null, verified: true },
+  { name: 'Backpack', category: 'Luggage', detail: 'lululemon', note: "Looks great and makes a great day pack. I have stuffed it full many times and it has held up well, especially around the zippers. That's where you can sometimes see bags start to fall apart, and it never has on this one.", url: null, verified: true },
 
   // Unconfirmed filler from the Manus build. Not published.
   { name: 'Merino wool crew neck', category: 'Tops', detail: 'Uniqlo · €35', note: '3× black, navy, grey', url: null, verified: false },
