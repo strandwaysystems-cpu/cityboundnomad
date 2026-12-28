@@ -16,18 +16,20 @@ export const WARDROBE_META: ListMeta = {
   slug: 'wardrobe',
   title: 'Wardrobe',
   intro:
-    "What I travel with, added one piece at a time. Functionality first, one bag, a palette that works in every city. Nothing here I don't wear.",
+    "What I travel with, added one piece at a time. Functionality first, one suitcase and one backpack, a palette that works in every city. Nothing here I don't wear.",
   empty:
     'Being rebuilt from what is genuinely in the bag right now, rather than approximated. Back shortly.',
-  order: ['Tops', 'Bottoms', 'Outerwear', 'Footwear', 'Bag'],
+  order: ['Tops', 'Bottoms', 'Outerwear', 'Footwear', 'Luggage'],
 };
 
 export const WARDROBE: Entry[] = [
-  // Confirmed by Chandler, December 2026: worn together in Riga. Model, price,
-  // time owned and a note are still to come from Chandler.
+  // Confirmed by Chandler, December 2026: worn and carried in Riga. Model,
+  // price, time owned and a note are still to come from Chandler.
   { name: 'Black hooded coat', category: 'Outerwear', detail: 'FRENN Helsinki', url: null, verified: true },
   { name: 'Black trousers', category: 'Bottoms', detail: 'lululemon', url: null, verified: true },
   { name: 'Black Chelsea boots', category: 'Footwear', detail: 'Thursday Boots', url: null, verified: true },
+  { name: 'Black suitcase', category: 'Luggage', detail: 'LEVEL8', url: null, verified: true },
+  { name: 'Backpack', category: 'Luggage', detail: 'lululemon', url: null, verified: true },
 
   // Unconfirmed filler from the Manus build. Not published.
   { name: 'Merino wool crew neck', category: 'Tops', detail: 'Uniqlo · €35', note: '3× black, navy, grey', url: null, verified: false },
@@ -39,7 +41,7 @@ export const WARDROBE: Entry[] = [
   { name: 'Merino cardigan', category: 'Outerwear', detail: 'Uniqlo · €45', note: '1× charcoal', url: null, verified: false },
   { name: 'White leather sneaker', category: 'Footwear', detail: 'Common Projects · €350', note: '1× the only pair', url: null, verified: false },
   { name: 'Merino wool socks', category: 'Footwear', detail: 'Darn Tough · €22', note: '5× black', url: null, verified: false },
-  { name: 'Everyday Backpack 26L', category: 'Bag', detail: 'Peak Design · €290', note: 'The entire wardrobe fits in this.', url: null, verified: false },
+  { name: 'Everyday Backpack 26L', category: 'Luggage', detail: 'Peak Design · €290', note: 'The entire wardrobe fits in this.', url: null, verified: false },
 ];
 
 /** The four principles behind the wardrobe. Brand philosophy, not product claims. */
@@ -56,8 +58,8 @@ export const WARDROBE_PRINCIPLES = [
   },
   {
     num: '03',
-    title: 'One bag, always',
-    body: "The one-bag constraint is the design constraint. If it doesn't fit in a 26L pack, it doesn't come. This forces better decisions.",
+    title: 'One suitcase, one backpack',
+    body: "The space is the design constraint. If it doesn't fit in the suitcase or the backpack, it doesn't come. This forces better decisions.",
   },
   {
     num: '04',

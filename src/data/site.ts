@@ -101,7 +101,7 @@ export const SECTIONS = [
     href: '/things',
     tagline: 'What I own, what I use, what I travel with.',
     description:
-      "The wardrobe that fits in one bag, the hair and skin routine, the gear. Nothing listed that isn't actually in use.",
+      "The wardrobe that fits in a suitcase and a backpack, the hair and skin routine, the gear. Nothing listed that isn't actually in use.",
   },
   {
     label: 'Notes',

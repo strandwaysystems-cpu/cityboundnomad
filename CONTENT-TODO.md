@@ -17,7 +17,7 @@ object and filling it in; see "Adding an entry" in the README for the shape.
 | Tours | `tours.ts` | **1 entry** — Iceland south-coast glacier hike, waterfalls and black sand beaches. Operator and price still to add in `detail`. |
 | Hair & skin | `grooming.ts` | **Empty.** |
 | Stays | `stays.ts` | **1 published** — Hi Loft Hostel, Reykjavik. Four others held back (below). |
-| Wardrobe | `wardrobe.ts` | **3 entries**: coat, trousers, boots. Model, price and notes still to come from Chandler. 10 filler items held back (below). |
+| Wardrobe | `wardrobe.ts` | **5 entries**: coat, trousers, boots, suitcase, backpack. Model, price and notes still to come from Chandler. 10 filler items held back (below). |
 
 Nothing was invented to fill these. A café list for cities someone hasn't sat in
 is exactly what this site exists not to be.
@@ -137,8 +137,7 @@ side.
 
 ## 5. Ideas not built
 
-- **Tech & everyday carry** — bag, laptop, camera, chargers. Overlaps the
-  one-bag angle. One data file plus a four-line page.
+- **Tech & everyday carry** — bag, laptop, camera, chargers. One data file plus a four-line page.
 - **Restaurants** — same shape as cafés; currently they'd go in `cafes.ts`
   under a "Food" category.
 - **Books, music, film** — the "things I like" that aren't bought or visited.
