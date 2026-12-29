@@ -99,12 +99,12 @@ photos.
 (Unsplash).
 
 **Taken down because they showed the wrong place** (2026-12-29): Reykjavik
-(looks like Vilnius) and Chania (stock photo of Santorini). Both need the right
+(was Vilnius, now on that card) and Chania (stock photo of Santorini). Both need the right
 photo.
 
-**Photographs wanted** for the 22 cities with none — the whole 2023 run, plus
-Lisbon, Lagos, Sevilla, Gothenburg and Jönköping. Six have one: Tallinn,
-Tartu, Pärnu, Helsinki, Stockholm and Copenhagen.
+**Photographs wanted** for the 21 cities with none — the whole 2023 run, plus
+Lisbon, Lagos, Sevilla, Gothenburg and Jönköping. Seven have one: Tallinn,
+Tartu, Pärnu, Helsinki, Vilnius, Stockholm and Copenhagen.
 
 **Adding photos.** `npm run photos -- <folder>` reads the GPS your camera
 wrote and sorts them by city. Photos that came through a messaging app or a

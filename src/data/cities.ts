@@ -283,7 +283,7 @@ export const CITIES: City[] = [
     costPerDayMin: 30,
     costPerDayMax: 60,
     tags: ['Baroque', 'Baltics', 'Creative', 'Walkable'],
-    image: null,
+    image: IMAGES.vilnius,
     trip: '2023-run',
   },
   {

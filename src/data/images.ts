@@ -34,6 +34,8 @@ export const IMAGES = {
   stockholm: '/images/places/stockholm/stockholm-01.webp',
   /** Uspenski Cathedral. Was on the Stockholm card by mistake until 2026-12-29 */
   helsinki: '/images/places/helsinki/helsinki-01.webp',
+  /** Old town street. Was on the Reykjavik card by mistake until 2026-12-29 */
+  vilnius: '/images/places/vilnius/vilnius-01.webp',
 
   /* Stock stand-ins from the original seed — replace with Chandler's own shots */
   copenhagen: 'https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=900&h=600&fit=crop&auto=format',
@@ -45,8 +47,7 @@ export const IMAGES = {
   londonTowerBridge: null,
 
   /* Taken down 2026-12-29 because they showed somewhere else: the Reykjavik one
-     (IMG_7501_59090165.jpeg on the CDN) looks like Vilnius old town, and the
-     Chania one was a stock photo of Santorini. Waiting for the right photos. */
+     was Vilnius (now on that card), and the Chania one was a stock photo of Santorini. Waiting for the right photos. */
   reykjavik: null,
   chania: null,
 } as const;
