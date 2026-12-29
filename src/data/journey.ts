@@ -91,6 +91,83 @@ export interface Essay {
 
 export const ESSAYS: Essay[] = [
   {
+    title: 'One Day in Helsinki: Suomenlinna and Löyly Sauna',
+    slug: 'one-day-in-helsinki',
+    type: 'honest_notes',
+    city: 'Helsinki',
+    excerpt:
+      'Coffee, the cathedral, a boat to a sea fortress, then a sauna by the water. How I would spend one day in Helsinki, with what the ferry and the sauna cost.',
+    body: [
+      'If you have one day in Helsinki, this is the order I would do it in: coffee, the cathedral, a boat out to the sea fortress for the afternoon, and a sauna before the evening.',
+      [
+        { src: '/images/notes/helsinki-day/suomenlinna.webp', width: 739, height: 1313, alt: 'Chandler in a black coat on the grass inside the stone walls of Suomenlinna', caption: 'Suomenlinna' },
+      ],
+      '## Morning: coffee and the cathedral',
+      'Start the day with a cup of coffee at one of Helsinki\'s many cafes. Then make your way to Helsinki Cathedral, and take in the sights of the city on the way.',
+      '## Afternoon: the boat to Suomenlinna',
+      'Market Square is not far from the cathedral. Grab a bite there while you wait for the boat, then take it out to Suomenlinna, the island fortress, and explore it for the afternoon.',
+      'The public ferry leaves from the eastern side of Market Square and takes about 15 minutes. It runs all year. A normal AB ticket covers it, €3.30 for an adult and valid for 90 minutes. That comes from [HSL, the Helsinki transport authority](https://www.hsl.fi/en/travelling/visitors/suomenlinna), checked in December 2026.',
+      [
+        { src: '/images/notes/helsinki-day/waterfront.webp', width: 1200, height: 1200, alt: 'Chandler sitting on a granite wall by the water in Helsinki under a grey sky', caption: 'By the water in Helsinki' },
+        { src: '/images/notes/helsinki-day/shore.webp', width: 720, height: 720, alt: 'A curved gravel path and low granite wall in Helsinki, with a church spire behind the trees' },
+      ],
+      '## Evening: Löyly',
+      'Back on the mainland, go to Löyly, relax in the sauna and get ready to go out for the evening. I had a really awesome sauna experience there. If you have never been to a sauna before, this is the place to go.',
+      'You can get into the Gulf of Finland straight from the sauna. A two-hour visit is €29 with a towel included. The saunas are mixed, so swimwear stays on, and booking ahead is recommended. Those details are from [Löyly\'s own page](https://www.loylyhelsinki.fi/en/public-sauna), checked in December 2026.',
+    ],
+    date: 'December 2026',
+    readTime: '2 min',
+    verified: true,
+  },
+  {
+    title: 'Chania: Walk Out to the Lighthouse at Sunset',
+    slug: 'chania-lighthouse-sunset',
+    type: 'honest_notes',
+    city: 'Chania',
+    excerpt:
+      'The best free thing to do in Chania, Crete: walk out to the lighthouse while the sun is setting, and bring something to drink.',
+    body: [
+      'The best free thing to do in Chania is to walk out to the lighthouse while the sun is setting.',
+      [
+        { src: '/images/notes/chania-lighthouse/lighthouse.webp', width: 1200, height: 1500, alt: 'Chandler stepping between stone bollards on the Chania waterfront, with the lighthouse across the water', caption: 'The lighthouse' },
+      ],
+      'I highly recommend taking a bottle of wine or a few beers, sitting out there and watching the sunset.',
+      [
+        { src: '/images/notes/chania-lighthouse/walk.webp', width: 1200, height: 1500, alt: 'Chandler walking along a stone wall in warm evening light, with the harbour behind', caption: 'On the way out' },
+        { src: '/images/notes/chania-lighthouse/breakwater.webp', width: 1200, height: 1500, alt: 'Chandler standing on the breakwater beside a bank of rocks, with the sea and hills behind', caption: 'On the breakwater' },
+      ],
+      '## One more thing',
+      'It\'s pronounced Hania. I still call it Chania.',
+    ],
+    date: 'December 2026',
+    readTime: '1 min',
+    verified: true,
+  },
+  {
+    title: 'Pärnu: I Booked One Night and Stayed Another Day',
+    slug: 'parnu-one-more-day',
+    type: 'honest_notes',
+    city: 'Pärnu',
+    excerpt:
+      'Estonia\'s summer capital was one of the biggest surprises of my time in Estonia. One walk down to the beach was enough to change the plan.',
+    body: [
+      'Pärnu, the summer capital of Estonia, was one of the biggest surprises from my time there. I had only booked one night. After walking around and going down to the beach, I had to stay for another day.',
+      [
+        { src: '/images/notes/parnu-extra-day/boardwalk.webp', width: 1200, height: 1500, alt: 'Chandler walking along a wooden boardwalk over pale sand at Pärnu Beach', caption: 'Pärnu Beach, on a later trip' },
+      ],
+      '## My favourite spot',
+      'My favourite spot in the world is on top of the Aloha Cafe, looking over Pärnu Beach and out to the Baltic Sea. I still can\'t get over how peaceful it felt.',
+      [
+        { src: '/images/notes/parnu-extra-day/aloha.webp', width: 1200, height: 1500, alt: 'Chandler with a drink on the white terrace of the Aloha Cafe, with the beach and sea behind', caption: 'On top of the Aloha Cafe, May 2022' },
+      ],
+      'I can only imagine how fun this place would be during midsummer.',
+      'Greece may have the islands, but Pärnu has the best beach around.',
+    ],
+    date: 'December 2026',
+    readTime: '1 min',
+    verified: true,
+  },
+  {
     title: 'Hellasgården Sauna: A Cold Lake Dip Outside Stockholm',
     slug: 'hellasgarden-sauna-cold-lake',
     type: 'honest_notes',

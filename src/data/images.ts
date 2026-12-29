@@ -39,8 +39,8 @@ export const IMAGES = {
   /** Hallgrímskirkja, a still from Chandler's own video, September 2022 */
   reykjavik: '/images/places/reykjavik/reykjavik-01.webp',
 
-  /* Stock stand-ins from the original seed — replace with Chandler's own shots */
-  copenhagen: 'https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=900&h=600&fit=crop&auto=format',
+  /** Nyhavn, from Chandler's own Instagram post of 2025-03-05 */
+  copenhagen: '/images/places/copenhagen/copenhagen-01.webp',
 
   /* Chandler's own, imported by tools/import-photos.mjs */
   tartuPortrait: '/images/places/tartu/tartu-01.webp',
@@ -48,8 +48,8 @@ export const IMAGES = {
   /* Lost in the Manus export */
   londonTowerBridge: null,
 
-  /* Taken down 2026-12-29: it was a stock photo of Santorini. */
-  chania: null,
+  /** The old harbour, a still from Chandler's own Reel of 2023-05-13 (720px wide) */
+  chania: '/images/places/chania/chania-01.webp',
 } as const;
 
 export type ImageRef = string | null;

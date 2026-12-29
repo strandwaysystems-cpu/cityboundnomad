@@ -53,6 +53,16 @@ export const CAFES: Entry[] = [
     verified: true,
   },
   {
+    name: 'Aloha Cafe',
+    category: 'Coffee',
+    city: 'Pärnu',
+    note: 'My favourite spot in the world: sitting on top of the cafe, overlooking Pärnu Beach and beyond to the Baltic Sea.',
+    detail: 'Ranna puiestee 9, on the beach',
+    since: 'May 2022',
+    url: null,
+    verified: true,
+  },
+  {
     name: 'Kaffi Loki',
     category: 'Food',
     city: 'Reykjavik',
