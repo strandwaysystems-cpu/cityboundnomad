@@ -36,6 +36,8 @@ export const IMAGES = {
   helsinki: '/images/places/helsinki/helsinki-01.webp',
   /** Old town street. Was on the Reykjavik card by mistake until 2026-12-29 */
   vilnius: '/images/places/vilnius/vilnius-01.webp',
+  /** Hallgrímskirkja, a still from Chandler's own video, September 2022 */
+  reykjavik: '/images/places/reykjavik/reykjavik-01.webp',
 
   /* Stock stand-ins from the original seed — replace with Chandler's own shots */
   copenhagen: 'https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=900&h=600&fit=crop&auto=format',
@@ -46,9 +48,7 @@ export const IMAGES = {
   /* Lost in the Manus export */
   londonTowerBridge: null,
 
-  /* Taken down 2026-12-29 because they showed somewhere else: the Reykjavik one
-     was Vilnius (now on that card), and the Chania one was a stock photo of Santorini. Waiting for the right photos. */
-  reykjavik: null,
+  /* Taken down 2026-12-29: it was a stock photo of Santorini. */
   chania: null,
 } as const;
 

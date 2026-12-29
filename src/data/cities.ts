@@ -439,7 +439,7 @@ export function citySlug(name: string): string {
 }
 
 /** Cities shown on the homepage teaser — the ones with real photography. */
-export const FEATURED_CITY_NAMES = ['Tallinn', 'Helsinki', 'Stockholm', 'Pärnu'] as const;
+export const FEATURED_CITY_NAMES = ['Reykjavik', 'Tallinn', 'Stockholm', 'Pärnu'] as const;
 
 export const featuredCities = FEATURED_CITY_NAMES.map(
   (name) => CITIES.find((c) => c.name === name)!
