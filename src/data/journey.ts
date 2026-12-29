@@ -91,6 +91,29 @@ export interface Essay {
 
 export const ESSAYS: Essay[] = [
   {
+    title: 'The Curonian Spit by Bike, from Klaipėda',
+    slug: 'curonian-spit-by-bike',
+    type: 'honest_notes',
+    city: 'Klaipeda',
+    excerpt:
+      'A bike from the hostel, a short ferry from Klaipėda, and underrated Baltic beaches. How to get over to the Curonian Spit, and how far the cycle path goes.',
+    body: [
+      'What I remember most about cycling on the Curonian Spit is how underrated Baltic beaches are.',
+      'The spit is a long, thin strip of sand dunes and pine forest, with the Baltic Sea on one side and a lagoon on the other. It starts just across the water from Klaipėda, in Lithuania. I went in 2023.',
+      '## Getting a bike',
+      'I rented mine from the hostel I was staying at, Klaipėda Hostel. I don\'t remember the exact cost, but it was not expensive. Ask them what it costs now.',
+      '## Getting across',
+      'The Old Ferry Terminal in the city centre takes passengers and bicycles over to Smiltynė, on the spit. Ferries go every 30 minutes in the warmer season and every hour in the colder season. That comes from [Klaipėda\'s tourism site](https://klaipedon.lt/en/transport/ferry-to-smiltyne/), checked in December 2026.',
+      '## How far you can go',
+      'I don\'t remember how far I rode, so here is the path itself. It runs 52 km from Smiltynė to Nida. It is mostly flat, and most of it is separate from other traffic. The renovation was finished in 2024, after my trip.',
+      'Juodkrantė is the first village, 21 km from Klaipėda. Pervalka is another 16.5 km, past the grey dunes of the Nagliai Nature Reserve. The distances are from [EuroVelo](https://en.eurovelo.com/news/2026-05-21_the-curonian-spit-a-coastal-route-of-wildlife-and-culture), checked in December 2026.',
+      'You don\'t have to do all of it. Remember that you need to get back to the ferry too.',
+    ],
+    date: 'December 2026',
+    readTime: '1 min',
+    verified: true,
+  },
+  {
     title: 'One Day in Helsinki: Suomenlinna and Löyly Sauna',
     slug: 'one-day-in-helsinki',
     type: 'honest_notes',
