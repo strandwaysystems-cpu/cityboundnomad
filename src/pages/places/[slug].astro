@@ -10,6 +10,7 @@ import { CAFES } from '../../data/cafes';
 import { TOURS } from '../../data/tours';
 import { STAYS } from '../../data/stays';
 import { byCity } from '../../data/lists';
+import { ESSAYS } from '../../data/journey';
 import { photosFor } from '../../data/photos';
 import { published } from '../../data/flags';
 
@@ -33,6 +34,8 @@ const cafes = byCity(published(CAFES), city.name);
 const tours = byCity(published(TOURS), city.name);
 const stays = published(STAYS).filter((s) => s.city === city.name);
 
+const notes = published(ESSAYS).filter((e) => e.city === city.name && e.body.length > 0);
+
 const trip = TRIPS.find((t) => t.id === city.trip)!;
 const returns = (city.returnedOn ?? []).map((id) => TRIPS.find((t) => t.id === id)!).filter(Boolean);
 
@@ -44,7 +47,7 @@ const cost =
 /* Photos imported from the camera roll, matched to this city by their GPS. */
 const photos = photosFor(city.name);
 
-const hasAnything = cafes.length + tours.length + stays.length + photos.length > 0;
+const hasAnything = cafes.length + tours.length + stays.length + photos.length + notes.length > 0;
 /* One disclosure per page, shown if anything on it is a paid link — a stay's
    booking link or an affiliate entry in either list. */
 const hasPaidLink =
@@ -151,6 +154,29 @@ const jsonLd = [
 
   <section class="section">
     <div class="container">
+      {
+        notes.length > 0 && (
+          <div class="mb-4">
+            <h2 class="display-sm mb-2">Notes from here</h2>
+            <div class="cell-grid cell-grid--flow">
+              {notes.map((note) => (
+                <a
+                  class="entry card-hover"
+                  href={`/notes/${note.slug}`}
+                  style="text-decoration:none; color:inherit; display:block"
+                >
+                  <h3>{note.title}</h3>
+                  <p class="body-sm">{note.excerpt}</p>
+                  <p class="link-cta mt-2">
+                    Read it <Icon name="arrow-right" size={12} />
+                  </p>
+                </a>
+              ))}
+            </div>
+          </div>
+        )
+      }
+
       {
         stays.length > 0 && (
           <div class="mb-4">

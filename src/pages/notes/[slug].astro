@@ -44,8 +44,9 @@ function parseLinks(source: string): Segment[] {
 }
 
 const blocks = essay.body.map((block) => {
+  if (typeof block !== 'string') return { images: block, isHeading: false, segments: [] };
   const isHeading = block.startsWith('## ');
-  return { isHeading, segments: parseLinks(isHeading ? block.slice(3) : block) };
+  return { images: null, isHeading, segments: parseLinks(isHeading ? block.slice(3) : block) };
 });
 
 const jsonLd = [
@@ -79,7 +80,34 @@ const jsonLd = [
       <div class="container container--narrow">
         <div class="prose">
           {
-            blocks.map(({ isHeading, segments }) => {
+            blocks.map(({ images, isHeading, segments }) => {
+              if (images) {
+                return (
+                  <div class={`note-images${images.length > 1 ? ' note-images--pair' : ''}`}>
+                    {images.map((image) => (
+                      <figure>
+                        <a href={image.src} aria-label={`Open full size: ${image.alt}`}>
+                          <img
+                            src={image.src}
+                            srcset={
+                              image.small
+                                ? `${image.small.src} ${image.small.width}w, ${image.src} ${image.width}w`
+                                : undefined
+                            }
+                            sizes={image.small ? '(min-width: 768px) 720px, 92vw' : undefined}
+                            alt={image.alt}
+                            width={image.width}
+                            height={image.height}
+                            loading="lazy"
+                            decoding="async"
+                          />
+                        </a>
+                        {image.caption && <figcaption>{image.caption}</figcaption>}
+                      </figure>
+                    ))}
+                  </div>
+                );
+              }
               const content = segments.map((seg) =>
                 seg.href ? (
                   seg.href.startsWith('/') ? (

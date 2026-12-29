@@ -64,19 +64,72 @@ export const ESSAY_TYPE_LABELS: Record<EssayType, string> = {
   update: 'Update',
 };
 
+export interface EssayImage {
+  src: string;
+  /** Optional narrower copy, used on small screens */
+  small?: { src: string; width: number };
+  width: number;
+  height: number;
+  alt: string;
+  caption?: string;
+}
+
 export interface Essay {
   title: string;
   slug: string;
   type: EssayType;
   excerpt: string;
-  /** Paragraphs. Empty means the essay has a title but was never written. */
-  body: string[];
+  /** Paragraphs, or a row of one or more images. Empty means the essay has a
+      title but was never written. */
+  body: (string | EssayImage[])[];
+  /** Matches a name in cities.ts. Lists the note on that city's page too. */
+  city?: string;
   date: string;
   readTime: string;
   verified: boolean;
 }
 
 export const ESSAYS: Essay[] = [
+  {
+    title: 'Hellasgården to Solsidan: An 11 km Hike Outside Stockholm',
+    slug: 'hellasgarden-to-solsidan-hike',
+    type: 'honest_notes',
+    city: 'Stockholm',
+    excerpt:
+      'The Green Trail from the lake at Hellasgården to the train at Solsidan. About 11 km of pine ridge, boardwalk and lakeshore, walked in March 2025, with a map of the route.',
+    body: [
+      'The day after the sauna and the cold lake at Hellasgården, I went back and walked from there to Solsidan, out in Saltsjöbaden. The route is called Gröna spåret, the Green Trail. It is marked with green paint on the trees, and it comes to about 11 km including the last stretch to the station.',
+      [
+        {
+          src: '/images/notes/hellasgarden-solsidan/map.webp',
+          small: { src: '/images/notes/hellasgarden-solsidan/map-1200.webp', width: 1200 },
+          width: 2400,
+          height: 1600,
+          alt: 'Map of the hike from Hellasgården, around the north of Källtorpssjön and through Erstavik, to Solsidan station',
+          caption: 'The route, with the times and places my photos and videos were taken. Open the map to see it full size. Map data © OpenStreetMap contributors.',
+        },
+      ],
+      '## The first half: lake and pine ridge',
+      'The trail starts at Hellasgården and goes around the north side of Källtorpssjön. I was at the lakeshore at 11:46. By 12:55 the path had climbed onto bare rock between pines, about 4 km in.',
+      [
+        { src: '/images/notes/hellasgarden-solsidan/lake.webp', width: 1200, height: 1500, alt: 'A pine on the shore of Källtorpssjön under a blue sky, with two long shadows on the grass', caption: 'Källtorpssjön, 11:46' },
+        { src: '/images/notes/hellasgarden-solsidan/ridge.webp', width: 1200, height: 1500, alt: 'Bare rock and tree roots on a pine ridge, with a green trail mark painted on a trunk', caption: 'The ridge, 12:55. The green mark is on the trunk to the right.' },
+      ],
+      '## The second half: forest road, boardwalk, water',
+      'After the ridge it drops to a forest road, then a boardwalk over boggy ground. There was still snow beside the planks in the middle of March. The path gets rocky again before it reaches Lundsjön-Dammsjön, the last lake before Solsidan. Just after the lake, the Green Trail shares its path with the Blue Trail for about half a kilometre, so keep following the green marks where they split.',
+      [
+        { src: '/images/notes/hellasgarden-solsidan/board.webp', width: 1200, height: 1500, alt: 'A narrow wooden boardwalk curving through boggy ground with patches of snow', caption: 'The boardwalk, 13:33' },
+        { src: '/images/notes/hellasgarden-solsidan/lundsjon.webp', width: 1200, height: 1500, alt: 'A still, dark lake seen from a rock slab with a little snow on it', caption: 'Lundsjön-Dammsjön, 14:37' },
+      ],
+      'I walked into Solsidan at 15:12. That is just under three and a half hours from the first lake, stops included.',
+      '## Getting there and back',
+      'From T-Centralen, take the metro two stops to Slussen and change to bus 401 to Hellasgården. The hike ends at Solsidan station, on the Saltsjöbanan line. Trains there do not run all the way into Slussen while it is being rebuilt, and buses cover the gap, so check the SL app before you set off.',
+      'If you want to follow the same line, [download the route as a GPX file](/downloads/hellasgarden-to-solsidan.gpx) and open it in your hiking app.',
+    ],
+    date: 'December 2026',
+    readTime: '2 min',
+    verified: true,
+  },
   {
     title: "Solo Travel in Europe: 6 Things I Wish I'd Done Differently",
     slug: 'solo-travel-europe-lessons',

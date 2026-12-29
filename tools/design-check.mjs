@@ -24,7 +24,8 @@ const BASE = process.argv.includes('--url')
 const ROUTES = [
   '/', '/places', '/things', '/notes', '/about', '/stays',
   '/wardrobe', '/cafes', '/tours', '/grooming',
-  '/places/copenhagen', '/notes/tallinn-may-2022', '/links', '/404',
+  '/places/copenhagen', '/places/stockholm', '/notes/tallinn-may-2022',
+  '/notes/hellasgarden-to-solsidan-hike', '/links', '/404',
 ];
 
 const findings = [];

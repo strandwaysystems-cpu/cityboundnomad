@@ -1659,6 +1659,40 @@ ol {
   color: var(--c-ink-faint);
 }
 
+/* A subheading belongs to the text under it, so the larger gap goes above. */
+.prose > h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--c-ink);
+}
+
+/* Images inside a note: full measure on their own, side by side as a pair. */
+.note-images {
+  display: grid;
+  gap: 1.25rem;
+  margin-block: 2rem;
+}
+
+@media (min-width: 640px) {
+  .note-images--pair {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.note-images img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--r-lg);
+  background: var(--c-bg-alt);
+}
+
+.note-images figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--c-ink-muted);
+}
+
 /* ─── Link-in-bio page (/links) ───────────────────────────────────────────── */
 
 /* Its own world: no site chrome, one thumb-width column, big targets. Stays
