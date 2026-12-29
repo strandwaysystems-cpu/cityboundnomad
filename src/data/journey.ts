@@ -14,7 +14,7 @@
  *
  * Essay body formatting (rendered by src/pages/notes/[slug].astro):
  *   - a block starting with "## " is a subheading
- *   - [text](https://...) is a link (external links get rel="sponsored")
+ *   - [text](https://...) is a link (affiliate links get rel="sponsored")
  */
 
 export interface Milestone {
@@ -91,6 +91,40 @@ export interface Essay {
 
 export const ESSAYS: Essay[] = [
   {
+    title: 'Hellasgården Sauna: A Cold Lake Dip Outside Stockholm',
+    slug: 'hellasgarden-sauna-cold-lake',
+    type: 'honest_notes',
+    city: 'Stockholm',
+    excerpt:
+      'A sauna by the lake at Hellasgården, then straight into the cold water in March 2025. How to get there by metro and bus, what it costs, and the rules worth knowing before you go.',
+    body: [
+      'Sauna first, then straight into the lake. This was a Saturday in the middle of March 2025, at Hellasgården, just outside Stockholm. The lake is called Källtorpssjön, and a jetty with a ladder takes you down into it.',
+      [
+        { src: '/images/notes/hellasgarden-sauna/lake.webp', width: 1080, height: 810, alt: 'Chandler smiling in the dark water of Källtorpssjön, beside the ladder of a wooden jetty', caption: 'Källtorpssjön, 17:06, after the sauna' },
+      ],
+      'There are no photos of the sauna itself. Everyone in there is nude, so the phone stays away.',
+      '## Getting there',
+      'You do not need a car. From T-Centralen, take the red or green metro line two stops to Slussen, then bus 401 to the stop called Hellasgården. Tap your phone on the metro, then tap it again on the bus. It carries on with the same 75-minute ticket.',
+      'I was on the bus at 16:27, on foot at 16:32, and in the lake by 17:06 with the sauna already behind me.',
+      [
+        { src: '/images/notes/hellasgarden-sauna/bus.webp', width: 1200, height: 1500, alt: 'View through the front window of a Stockholm bus, with a ticket reader and yellow handrail', caption: 'On the bus, 16:27' },
+        { src: '/images/notes/hellasgarden-sauna/walk.webp', width: 1200, height: 1500, alt: 'A paved path beside a road under a pale evening sky, with bare trees ahead', caption: 'Walking from the bus, 16:32' },
+      ],
+      '## Before you go',
+      'These details come from [Hellasgården\'s sauna page](https://hellasgarden.se/en/aktiviteter/bastu/), checked in December 2026. Look there again before you set off, because hours change on some weekends and in summer.',
+      'Booking: you book a start time online and get up to 90 minutes. On weekends the first start is 9:15 and the last is 16:15.',
+      'Price: 180 kr on weekends and from 13:00 on Fridays. Weekdays are cheaper, from 110 kr in the daytime. Renting a towel is another 80 kr, so bring your own.',
+      'Swimwear: wear it on the terrace and the jetty, where being nude is not allowed. Anything you have worn in the lake cannot go back into the sauna.',
+      'Who goes where: women have their own sauna. From Monday to Wednesday they can use the men\'s sauna too.',
+      'On the jetty: it can be slippery, and diving is not allowed. Use the ladder.',
+      '## The next day',
+      'I came back the next morning and walked from the same lake to the train at Solsidan. That one has its own note: [Hellasgården to Solsidan, an 11 km hike](/notes/hellasgarden-to-solsidan-hike).',
+    ],
+    date: 'December 2026',
+    readTime: '2 min',
+    verified: true,
+  },
+  {
     title: 'Hellasgården to Solsidan: An 11 km Hike Outside Stockholm',
     slug: 'hellasgarden-to-solsidan-hike',
     type: 'honest_notes',
@@ -98,7 +132,7 @@ export const ESSAYS: Essay[] = [
     excerpt:
       'The Green Trail from the lake at Hellasgården to the train at Solsidan. About 11 km of pine ridge, boardwalk and lakeshore, walked in March 2025, with a map of the route.',
     body: [
-      'The day after the sauna and the cold lake at Hellasgården, I went back and walked from there to Solsidan, out in Saltsjöbaden. The route is called Gröna spåret, the Green Trail. It is marked with green paint on the trees, and it comes to about 11 km including the last stretch to the station.',
+      'The day after [the sauna and the cold lake at Hellasgården](/notes/hellasgarden-sauna-cold-lake), I went back and walked from there to Solsidan, out in Saltsjöbaden. The route is called Gröna spåret, the Green Trail. It is marked with green paint on the trees, and it comes to about 11 km including the last stretch to the station.',
       [
         {
           src: '/images/notes/hellasgarden-solsidan/map.webp',

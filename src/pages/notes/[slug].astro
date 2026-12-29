@@ -22,8 +22,10 @@ const { essay } = Astro.props;
 /* Minimal formatting for essay bodies, rendered without set:html so text is
    always escaped:
      - a block starting with "## " becomes a subheading
-     - [text](https://...) becomes a link (external links open in a new tab
-       and are marked rel="sponsored", since they are affiliate links) */
+     - [text](https://...) becomes a link (external links open in a new tab;
+       affiliate links are also marked rel="sponsored") */
+const AFFILIATE = /^https:\/\/(gyg\.me|[a-z]+\.stay22\.com)\//;
+
 interface Segment {
   text: string;
   href?: string;
@@ -113,9 +115,7 @@ const jsonLd = [
                   seg.href.startsWith('/') ? (
                     <a href={seg.href}>{seg.text}</a>
                   ) : (
-                    <a href={seg.href} target="_blank" rel="sponsored noopener noreferrer">
-                      {seg.text}
-                    </a>
+                    <a href={seg.href} target="_blank" rel={AFFILIATE.test(seg.href) ? 'sponsored noopener noreferrer' : 'noopener noreferrer'}>{seg.text}</a>
                   )
                 ) : (
                   seg.text

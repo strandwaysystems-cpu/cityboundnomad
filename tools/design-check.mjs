@@ -25,7 +25,7 @@ const ROUTES = [
   '/', '/places', '/things', '/notes', '/about', '/stays',
   '/wardrobe', '/cafes', '/tours', '/grooming',
   '/places/copenhagen', '/places/stockholm', '/notes/tallinn-may-2022',
-  '/notes/hellasgarden-to-solsidan-hike', '/links', '/404',
+  '/notes/hellasgarden-to-solsidan-hike', '/notes/hellasgarden-sauna-cold-lake', '/links', '/404',
 ];
 
 const findings = [];
