@@ -17,7 +17,7 @@
 const CDN = 'https://d2xsxph8kpxj0f.cloudfront.net/310519663417824304/F7b6SFnWCLwyMjqYJ7ubHh';
 
 export const IMAGES = {
-  /** Copenhagen cobblestone street — homepage hero */
+  /** Strandvägen waterfront, Stockholm — homepage hero */
   hero: `${CDN}/IMG_1068_6e0e777a.jpeg`,
   /** Travel pillar */
   travel: `${CDN}/IMG_8108_df1be0e7.jpeg`,
@@ -25,23 +25,30 @@ export const IMAGES = {
   style: `${CDN}/IMG_7866_4114edb3.png`,
   /** Chandler in a European cafe — The Journey pillar */
   journey: `${CDN}/IMG_0943_a7de6966.png`,
-  stockholm: `${CDN}/IMG_8123_74822907.jpeg`,
-  reykjavik: `${CDN}/IMG_7501_59090165.jpeg`,
   parnu: `${CDN}/parnu-dusk_7e356beb.jpeg`,
 
   /* Chandler's own, imported by tools/import-photos.mjs and served from this
      origin rather than a CDN we do not control. */
   tallinn: '/images/places/tallinn/tallinn-01.webp',
+  /** Strandvägen and the Strömma boats, from the water */
+  stockholm: '/images/places/stockholm/stockholm-01.webp',
+  /** Uspenski Cathedral. Was on the Stockholm card by mistake until 2026-12-29 */
+  helsinki: '/images/places/helsinki/helsinki-01.webp',
 
   /* Stock stand-ins from the original seed — replace with Chandler's own shots */
   copenhagen: 'https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=900&h=600&fit=crop&auto=format',
-  chania: 'https://images.unsplash.com/photo-1533105079780-92b9be482077?w=900&h=600&fit=crop&auto=format',
 
   /* Chandler's own, imported by tools/import-photos.mjs */
   tartuPortrait: '/images/places/tartu/tartu-01.webp',
 
   /* Lost in the Manus export */
   londonTowerBridge: null,
+
+  /* Taken down 2026-12-29 because they showed somewhere else: the Reykjavik one
+     (IMG_7501_59090165.jpeg on the CDN) looks like Vilnius old town, and the
+     Chania one was a stock photo of Santorini. Waiting for the right photos. */
+  reykjavik: null,
+  chania: null,
 } as const;
 
 export type ImageRef = string | null;

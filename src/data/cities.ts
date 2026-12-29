@@ -122,7 +122,7 @@ export const CITIES: City[] = [
     costPerDayMin: 70,
     costPerDayMax: 110,
     tags: ['Scandinavian', 'Design', 'Ferry', 'Nordic Style'],
-    image: null,
+    image: IMAGES.helsinki,
     trip: '2022-tallinn',
     returnedOn: ['2023-run'],
   },
@@ -439,7 +439,7 @@ export function citySlug(name: string): string {
 }
 
 /** Cities shown on the homepage teaser — the ones with real photography. */
-export const FEATURED_CITY_NAMES = ['Reykjavik', 'Tallinn', 'Stockholm', 'Pärnu'] as const;
+export const FEATURED_CITY_NAMES = ['Tallinn', 'Helsinki', 'Stockholm', 'Pärnu'] as const;
 
 export const featuredCities = FEATURED_CITY_NAMES.map(
   (name) => CITIES.find((c) => c.name === name)!

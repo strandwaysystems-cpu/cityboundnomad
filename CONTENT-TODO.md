@@ -80,7 +80,7 @@ If any of those numbers were real, say so and they go back in.
 
 **Still pointing at Manus's CDN** (`d2xsxph8kpxj0f.cloudfront.net`) — works
 today, but it is not our infrastructure and can disappear without notice: hero,
-travel, style, journey, Stockholm, Reykjavik, Pärnu. Download each, convert to
+travel, style, journey, Pärnu. Download each, convert to
 `.webp`, put them in `public/images/`, update `images.ts`.
 
 **Lost in the Manus export** — these lived at `/manus-storage/...` paths that
@@ -95,12 +95,16 @@ city's name, so the grid stays even.
 `tartuPortrait` was on this list and is now restored from Chandler's own
 photos.
 
-**Stock stand-ins** worth replacing with Chandler's own shots: Copenhagen and
-Chania (both Unsplash). Tallinn is done.
+**Stock stand-in** worth replacing with Chandler's own shot: Copenhagen
+(Unsplash).
 
-**Photographs wanted** for the 21 cities with none — the whole 2023 run, plus
-Lisbon, Lagos, Sevilla, Gothenburg and Jönköping. Seven have one: Tallinn,
-Tartu, Pärnu, Reykjavik, Chania, Stockholm and Copenhagen.
+**Taken down because they showed the wrong place** (2026-12-29): Reykjavik
+(looks like Vilnius) and Chania (stock photo of Santorini). Both need the right
+photo.
+
+**Photographs wanted** for the 22 cities with none — the whole 2023 run, plus
+Lisbon, Lagos, Sevilla, Gothenburg and Jönköping. Six have one: Tallinn,
+Tartu, Pärnu, Helsinki, Stockholm and Copenhagen.
 
 **Adding photos.** `npm run photos -- <folder>` reads the GPS your camera
 wrote and sorts them by city. Photos that came through a messaging app or a
